@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>LeetCode Reminder</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <img src="Assets\leetcode_icon.png" alt="LeetCode Icon">
+  <h1>LeetCode Reminder</h1>
+
+  <div class="settings">
+    <h3>Reminder Settings</h3>
+
+    <div class="row">
+      <label for="reminderTime">Reminder Time:</label>
+      <input type="time" id="reminderTime" value="10:00">
+    </div>
+
+    <div class="row">
+      <label>
+        <input type="checkbox" id="enableReminder">
+        Enable Daily Reminder
+      </label>
+    </div>
+
+    <!-- Schedule Section -->
+    <div class="schedule-section">
+      <h4>Schedule</h4>
+      
+      <div class="schedule-options">
+        <label class="radio-label">
+          <input type="radio" name="schedule" value="everyday" id="scheduleEveryday">
+          <span>Every Day</span>
+        </label>
+        
+        <label class="radio-label">
+          <input type="radio" name="schedule" value="weekdays" id="scheduleWeekdays">
+          <span>Weekdays Only</span>
+        </label>
+        
+        <label class="radio-label">
+          <input type="radio" name="schedule" value="custom" id="scheduleCustom">
+          <span>Custom Days</span>
+        </label>
+      </div>
+
+      <!-- Custom Days Checkboxes (hidden by default) -->
+      <div class="custom-days" id="customDaysContainer" style="display: none;">
+        <label class="day-checkbox"><input type="checkbox" value="1" class="day-check"> Mon</label>
+        <label class="day-checkbox"><input type="checkbox" value="2" class="day-check"> Tue</label>
+        <label class="day-checkbox"><input type="checkbox" value="3" class="day-check"> Wed</label>
+        <label class="day-checkbox"><input type="checkbox" value="4" class="day-check"> Thu</label>
+        <label class="day-checkbox"><input type="checkbox" value="5" class="day-check"> Fri</label>
+        <label class="day-checkbox"><input type="checkbox" value="6" class="day-check"> Sat</label>
+        <label class="day-checkbox"><input type="checkbox" value="0" class="day-check"> Sun</label>
+      </div>
+    </div>
+
+    <div class="row buttons">
+      <button id="saveBtn">Save Settings</button>
+      <button id="testBtn">Test Notification</button>
+      <button id="settingsBtn">Settings</button>
+    </div>
+
+    <div id="status"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>LeetCode Reminder Settings</title>
+  <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+  <h1>LeetCode Reminder Settings</h1>
+
+  <div class="row">
+    <label>
+      <input type="checkbox" id="soundEnabled">
+      Enable sound when reminder triggers
+    </label>
+  </div>
+
+  <div class="row">
+    <label for="volume">Sound volume:</label>
+    <input type="range" id="volume" min="0" max="1" step="0.1">
+    <span id="volumeValue">0.7</span>
+  </div>
+
+  <div class="row">
+    <label>
+      <input type="checkbox" id="openNewTab">
+      Open LeetCode in a new tab when reminder triggers
+    </label>
+  </div>
+
+  <div class="row">
+    <label for="snoozeMinutes">Snooze duration (minutes):</label>
+    <select id="snoozeMinutes">
+      <option value="5">5 minutes</option>
+      <option value="10" selected>10 minutes</option>
+      <option value="15">15 minutes</option>
+      <option value="20">20 minutes</option>
+      <option value="30">30 minutes</option>
+    </select>
+  </div>
+
+  <button id="saveOptions">Save Settings</button>
+  <span id="status"></span>
+
+  <script src="settings.js"></script>
+</body>
+</html>

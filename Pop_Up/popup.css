@@ -1,0 +1,222 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 360px;
+  padding: 18px;
+  background: radial-gradient(
+    circle at top,
+    #1c1c1e 0%,
+    #0b0b0c 45%,
+    #000 100%
+  );
+  color: #ffffff;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont,
+               "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+img {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  margin-bottom: 18px;
+}
+
+.settings {
+  background: rgba(28, 28, 30, 0.9);
+  border-radius: 20px;
+  padding: 18px;
+  box-shadow:
+    inset 0 0 0 1px rgba(255,255,255,0.03),
+    0 20px 40px rgba(0,0,0,0.6);
+}
+
+.settings h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  opacity: 0.9;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  font-size: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.row label {
+  color: #d1d1d6;
+  font-weight: 500;
+}
+
+input[type="time"] {
+  background: linear-gradient(180deg, #2c2c2e, #1c1c1e);
+  color: #f5f5f7;
+  border: none;
+  border-radius: 12px;
+  padding: 6px 10px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  letter-spacing: 0.2px;
+  box-shadow:
+    inset 0 0 0 1px rgba(255,255,255,0.05),
+    0 2px 6px rgba(0,0,0,0.4);
+}
+
+input[type="time"]::-webkit-datetime-edit {
+  color: #f5f5f7;
+}
+
+input[type="time"]::-webkit-datetime-edit-text {
+  color: #9ca3af;
+}
+
+input[type="time"]::-webkit-datetime-edit-ampm-field {
+  color: #d1d5db;
+}
+
+input[type="time"]::-webkit-calendar-picker-indicator {
+  filter: invert(1) brightness(0.85);
+  opacity: 0.8;
+}
+
+input[type="checkbox"] {
+  accent-color: #dedede;
+  transform: scale(1.1);
+  margin-right: 8px;
+}
+
+/* Schedule Section */
+.schedule-section {
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.schedule-section h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #d1d1d6;
+  margin-bottom: 10px;
+}
+
+.schedule-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #d1d1d6;
+  cursor: pointer;
+}
+
+.radio-label input[type="radio"] {
+  margin-right: 8px;
+  accent-color: #dedede;
+}
+
+.radio-label span {
+  font-weight: 500;
+}
+
+/* Custom Days */
+.custom-days {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-top: 10px;
+  padding: 10px;
+  background: rgba(44, 44, 46, 0.5);
+  border-radius: 10px;
+}
+
+.day-checkbox {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  color: #d1d1d6;
+  cursor: pointer;
+}
+
+.day-checkbox input {
+  margin-right: 4px;
+  accent-color: #dedede;
+}
+
+.row.buttons {
+  display: flex;
+  gap: 10px;
+  border-bottom: none;
+  padding-top: 14px;
+}
+
+.row.buttons button {
+  flex: 1;
+  height: 50px;
+  min-width: 0;
+  padding: 5px 12px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.2;
+  white-space: normal;
+}
+
+button {
+  background: #2c2c2e;
+  color: #f3f0f0;
+  border: none;
+  border-radius: 14px;
+  padding: 10px 12px;
+  font-size: 13px;
+  font-weight: 550;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #3a3a3c;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+#saveBtn {
+  background: linear-gradient(135deg, #d1d1d6, #8e8e93);
+  color: #000;
+  font-weight: 600;
+}
+
+#saveBtn:hover {
+  filter: brightness(1.05);
+}
+
+#status {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #9ca3af;
+  text-align: center;
+}
